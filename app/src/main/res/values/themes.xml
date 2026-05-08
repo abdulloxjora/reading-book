@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Asosiy mavzu -->
+    <style name="Theme.ReadingBook" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Asosiy ranglar -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Aksent ranglari -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Fon -->
+        <item name="android:colorBackground">@color/background</item>
+    </style>
+
+    <!-- Splash mavzusi -->
+    <style name="Theme.ReadingBook.Splash" parent="Theme.ReadingBook">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowBackground">@color/primary</item>
+    </style>
+</resources>

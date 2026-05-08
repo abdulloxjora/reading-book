@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Reading Book</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Bosh sahifa</string>
+    <string name="nav_search">Qidiruv</string>
+    <string name="nav_favorites">Sevimlilar</string>
+
+    <!-- Umumiy -->
+    <string name="loading">Yuklanmoqda...</string>
+    <string name="error_loading">Yuklashda xatolik yuz berdi</string>
+    <string name="error_network">Internet aloqasi mavjud emas</string>
+    <string name="retry">Qayta urinish</string>
+    <string name="no_data">Ma\'lumot topilmadi</string>
+    <string name="no_favorites">Sevimli kitoblar yo\'q</string>
+
+    <!-- Kitob detali -->
+    <string name="book_author">Muallif:</string>
+    <string name="book_publisher">Nashriyot:</string>
+    <string name="book_published_date">Nashr sanasi:</string>
+    <string name="book_pages">Sahifalar soni:</string>
+    <string name="book_rating">Reyting:</string>
+    <string name="book_description">Tavsif</string>
+    <string name="book_categories">Kategoriya:</string>
+    <string name="book_language">Til:</string>
+    <string name="add_to_favorites">Sevimlilarga qo\'shish</string>
+    <string name="remove_from_favorites">Sevimlilardan olib tashlash</string>
+    <string name="added_to_favorites">Sevimlilarga qo\'shildi</string>
+    <string name="removed_from_favorites">Sevimlilardan olib tashlandi</string>
+    <string name="read_more">Batafsil o\'qish</string>
+
+    <!-- Qidiruv -->
+    <string name="search_hint">Kitob nomi yoki muallifni kiriting...</string>
+    <string name="search_empty">Kitob qidiring</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Reading Book Bildirishnomalari</string>
+    <string name="notification_channel_description">Yangi kitoblar haqida xabardor bo\'ling</string>
+    <string name="notification_title">📚 Reading Book</string>
+    <string name="notification_text">Bugun qaysi kitobni o\'qiymiz?</string>
+
+    <!-- Menu -->
+    <string name="menu_about">Ilova haqida</string>
+    <string name="menu_settings">Sozlamalar</string>
+    <string name="menu_share">Ulashish</string>
+    <string name="menu_notify">Bildirishnoma yuborish</string>
+
+    <!-- Splash -->
+    <string name="splash_subtitle">Kitoblar olamiga xush kelibsiz</string>
+</resources>

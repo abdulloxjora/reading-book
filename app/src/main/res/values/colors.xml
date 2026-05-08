@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Asosiy ranglar -->
+    <color name="primary">#5E35B1</color>
+    <color name="primary_dark">#4527A0</color>
+    <color name="primary_light">#7E57C2</color>
+    <color name="accent">#FF6F00</color>
+
+    <!-- Fon ranglari -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Matn ranglari -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Boshqa ranglar -->
+    <color name="divider">#E0E0E0</color>
+    <color name="favorite_red">#E53935</color>
+    <color name="rating_yellow">#FFC107</color>
+    <color name="success_green">#43A047</color>
+    <color name="error_red">#D32F2F</color>
+
+    <!-- Standart ranglar -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
